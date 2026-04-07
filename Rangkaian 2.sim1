@@ -1,0 +1,75 @@
+<circuit version="1.1.0-SR1" rev="2005" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="WaveGen" CircId="WaveGen-69" mainComp="false" Show_id="false" Show_Val="false" Pos="-152,-100" rotation="0" hflip="1" vflip="1" label="WaveGen-69" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Triangle" Freq="1 kHz" Phase="0 _º" Steps="100 _Steps" Duty="50 _%" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="10 V" Mid_Volt="0 V" />
+
+<item itemtype="Ground" CircId="Ground-75" mainComp="false" Show_id="false" Show_Val="false" Pos="80,-36" rotation="0" hflip="1" vflip="1" label="Ground-75" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Oscope" CircId="Oscope-90" mainComp="false" Show_id="false" Show_Val="false" Pos="332,24" rotation="0" hflip="1" vflip="1" label="Oscope-90" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="1000000000" TimPos="0,0,0,0," VolDiv="7.9902,7.9902,7.9902,7.9902," Tunnels=",,,," Trigger="4" Filter="0.1 V" AutoSC="4" Tracks="1" HideCh="false,false,false,false," VolPos="0,0,0,0," />
+
+<item itemtype="Oscope" CircId="Oscope-95" mainComp="false" Show_id="false" Show_Val="false" Pos="336,-168" rotation="0" hflip="1" vflip="1" label="Oscope-95" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="409600000" TimPos="-864167049,-864167049,-864167049,-864167049," VolDiv="11.8548,11.6305,1,1," Tunnels=",,,," Trigger="4" Filter="0.1 V" AutoSC="4" Tracks="1" HideCh="false,false,false,false," VolPos="-0.559861,0,0,0," />
+
+<item itemtype="Resistor" CircId="Resistor-100" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-92,-100" rotation="0" hflip="1" vflip="1" label="Resistor-100" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-101" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-24,-72" rotation="0" hflip="1" vflip="1" label="Resistor-101" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="opAmp" CircId="opAmp-102" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,-108" rotation="0" hflip="1" vflip="-1" label="opAmp-102" idLabPos="-16,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Gain="1000" Out_Imped="1e-14 Ω" Power_Pins="false" Switch_Pins="false" Volt_Pos="8 V" Volt_Neg="-8 V" />
+
+<item itemtype="opAmp" CircId="opAmp-103" mainComp="false" Show_id="false" Show_Val="false" Pos="112,-88" rotation="0" hflip="1" vflip="-1" label="opAmp-103" idLabPos="-16,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Gain="1000" Out_Imped="1e-14 Ω" Power_Pins="false" Switch_Pins="false" Volt_Pos="8 V" Volt_Neg="-8 V" />
+
+<item itemtype="Resistor" CircId="Resistor-104" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="44,-96" rotation="0" hflip="1" vflip="1" label="Resistor-104" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Ground" CircId="Ground-105" mainComp="false" Show_id="false" Show_Val="false" Pos="-64,-160" rotation="180" hflip="1" vflip="1" label="Ground-105" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-108" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="104,-136" rotation="0" hflip="1" vflip="1" label="Resistor-108" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Node" CircId="Node-106" mainComp="false" Pos="-64,-100" />
+
+<item itemtype="Node" CircId="Node-107" mainComp="false" Pos="8,-96" />
+
+<item itemtype="Node" CircId="Node-109" mainComp="false" Pos="76,-96" />
+
+<item itemtype="Node" CircId="Node-110" mainComp="false" Pos="152,-88" />
+
+<item itemtype="Node" CircId="Node-111" mainComp="false" Pos="-120,-100" />
+
+<item itemtype="Node" CircId="Node-112" mainComp="false" Pos="8,-72" />
+
+<item itemtype="Connector" uid="Connector-253" startpinid="Ground-105-Gnd" endpinid="opAmp-102-inputInv" pointList="-64,-144,-64,-116,-48,-116" />
+
+<item itemtype="Connector" uid="Connector-255" startpinid="Node-106-1" endpinid="Resistor-101-lPin" pointList="-64,-100,-64,-72,-40,-72" />
+
+<item itemtype="Connector" uid="Connector-256" startpinid="Resistor-100-rPin" endpinid="Node-106-0" pointList="-76,-100,-64,-100" />
+
+<item itemtype="Connector" uid="Connector-257" startpinid="Node-106-2" endpinid="opAmp-102-inputNinv" pointList="-64,-100,-48,-100" />
+
+<item itemtype="Connector" uid="Connector-258" startpinid="Node-107-1" endpinid="Resistor-104-lPin" pointList="8,-96,28,-96" />
+
+<item itemtype="Connector" uid="Connector-259" startpinid="opAmp-102-output" endpinid="Node-107-0" pointList="0,-108,8,-108,8,-96" />
+
+<item itemtype="Connector" uid="Connector-262" startpinid="Ground-75-Gnd" endpinid="opAmp-103-inputNinv" pointList="80,-52,80,-80,88,-80" />
+
+<item itemtype="Connector" uid="Connector-263" startpinid="Node-109-1" endpinid="Resistor-108-lPin" pointList="76,-96,76,-136,88,-136" />
+
+<item itemtype="Connector" uid="Connector-264" startpinid="Resistor-104-rPin" endpinid="Node-109-0" pointList="60,-96,76,-96" />
+
+<item itemtype="Connector" uid="Connector-265" startpinid="Node-109-2" endpinid="opAmp-103-inputInv" pointList="76,-96,88,-96" />
+
+<item itemtype="Connector" uid="Connector-267" startpinid="Node-110-1" endpinid="Oscope-95-Pin1" pointList="152,-88,204,-88,204,-184,248,-184" />
+
+<item itemtype="Connector" uid="Connector-268" startpinid="Resistor-108-rPin" endpinid="Node-110-0" pointList="120,-136,152,-136,152,-88" />
+
+<item itemtype="Connector" uid="Connector-269" startpinid="Node-110-2" endpinid="opAmp-103-output" pointList="152,-88,136,-88" />
+
+<item itemtype="Connector" uid="Connector-270" startpinid="Node-111-1" endpinid="Oscope-95-Pin0" pointList="-120,-100,-120,-216,248,-216" />
+
+<item itemtype="Connector" uid="Connector-271" startpinid="WaveGen-69-outnod" endpinid="Node-111-0" pointList="-136,-100,-120,-100" />
+
+<item itemtype="Connector" uid="Connector-272" startpinid="Node-111-2" endpinid="Resistor-100-lPin" pointList="-120,-100,-108,-100" />
+
+<item itemtype="Connector" uid="Connector-273" startpinid="Node-112-1" endpinid="Oscope-90-Pin0" pointList="8,-72,8,-24,244,-24" />
+
+<item itemtype="Connector" uid="Connector-274" startpinid="Node-107-2" endpinid="Node-112-0" pointList="8,-96,8,-72" />
+
+<item itemtype="Connector" uid="Connector-275" startpinid="Node-112-2" endpinid="Resistor-101-rPin" pointList="8,-72,-8,-72" />
+
+</circuit>
